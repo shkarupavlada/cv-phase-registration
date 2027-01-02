@@ -1,9 +1,12 @@
 .venv/
-data/
+/data/*
+!/data/urban/
+/data/urban/*
+!/data/urban/[0-1][0-9][0-9][ab].png
+!/data/urban/README.md
 __pycache__/
 *.aux
 *.log
 *.out
 *.synctex.gz
-*.xlsx
 tmp/
